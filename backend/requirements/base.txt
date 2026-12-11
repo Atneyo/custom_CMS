@@ -4,4 +4,4 @@ django-cors-headers
 django-environ
 django-filter
 mysqlclient
-pillow
+pyvips[binary]
